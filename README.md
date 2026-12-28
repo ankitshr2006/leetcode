@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ankitshr2006/leetcode/tree/master/0042-trapping-rain-water) |
+| [0239-sliding-window-maximum](https://github.com/ankitshr2006/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0904-fruit-into-baskets](https://github.com/ankitshr2006/leetcode/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
 |  |
@@ -31,5 +32,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/ankitshr2006/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0904-fruit-into-baskets](https://github.com/ankitshr2006/leetcode/tree/master/0904-fruit-into-baskets) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ankitshr2006/leetcode/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ankitshr2006/leetcode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ankitshr2006/leetcode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ankitshr2006/leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
