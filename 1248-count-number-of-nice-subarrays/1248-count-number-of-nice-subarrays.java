@@ -10,7 +10,7 @@ class Solution {
         int oddCount = 0;
         int count = 0;
 
-        for (int r = 0; r < nums.length; r++) {
+        for (int r = l; r < nums.length; r++) {
 
             if (nums[r] % 2 != 0) {
                 oddCount++;
